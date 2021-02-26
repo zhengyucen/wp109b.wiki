@@ -1,5 +1,7 @@
 #第一周筆記
 
+p是段落
+
 超連結
 
 ...html
@@ -30,3 +32,9 @@
 </body>
 </html>
 ...
+
+##markdown
+*[維基百科範例](markdown1.md)
+ˋˋˋmd
+https://zh.wikipedia.org/zh-tw/Markdown
+ˋˋˋ
