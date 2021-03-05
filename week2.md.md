@@ -46,6 +46,7 @@ p    {color: red;}
 </style>
 外部改變(適用多個文件)
 <link rel="stylesheet" href="styles.css">寫在head內,由文件一次控制多個網站
+
 https://www.w3schools.com/html/html_css.asp 範例
 
 border:12px solid powderblue;(邊框粗細和顏色)
