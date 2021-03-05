@@ -38,9 +38,18 @@ https://www.w3schools.com/html/html_quotation_elements.asp 引用(較少使用)
 
 https://www.1keydata.com/css-tutorial/tw/border.php 邊框改變
 
-寫在head內可以一次改變所有p or h顏色
+內部改變(適用單個文件)寫在head內可以一次改變所有p or h顏色
 <style>
 body {background-color: powderblue;}
 h1   {color: blue;}
 p    {color: red;} 
 </style>
+外部改變(適用多個文件)
+<link rel="stylesheet" href="styles.css">寫在head內,由文件一次控制多個網站
+https://www.w3schools.com/html/html_css.asp 範例
+
+border:12px solid powderblue;(邊框粗細和顏色)
+padding: 40px;內距 改變字與框框的距離
+margin: 40px;外距 改變2段標籤(字加框為一標籤)之間的距離
+
+範例:https://www.branbibi.com/blog/s.php?n=css-note&tid=CSS_%E7%9A%84_margin_%E8%88%87_padding_%E6%9C%89%E4%BB%80%E9%BA%BC%E5%B7%AE%E5%88%A5
