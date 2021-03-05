@@ -66,5 +66,8 @@ alt-指定圖片的替代文字
 
 ex:img src="img_chania.jpg" alt="Flowers in Chania"
 
-每個表行都定義有一個<tr>標記。每個表頭都有一個<th>標籤定義。每個表數據/單元格都有一個<td>標籤定義 。
+每個表行都定義有一個<tr>標記。
+每個表頭都有一個<th>標籤定義。
+每個表數據/單元格都有一個<td>標籤定義 。
+
 可改變表格樣式詳細看:https://www.w3schools.com/html/html_tables.asp
