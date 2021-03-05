@@ -1,5 +1,6 @@
 #第二周筆記
 實作都在week2檔案中
+
 style="color:red;" or style="color:#0000ff;" 後面色碼
 使字型變色
 
@@ -14,3 +15,19 @@ style="font-size:60px;"可以使字型放大
 段落之間加上 hr 可以產生水平線
 br 放在字之間,則可以強制換行
 pre 取代 p 則是使用以你打的格式為主
+
+style="background-color:powderblue;"可以加在body(整夜變色)或只是加在p or h使該段背景變色
+style="font-family:verdana;"可以變字體
+style="text-align:center;"對齊方式
+
+加在p後方
+<b> - 粗體文字
+<strong> -重要文字
+<i> -斜體文字
+<em> -強調文字
+<mark> -標記文字
+<small> -較小的文字
+<del> -刪除的文字
+<ins> -插入文字
+<sub> -下標文字
+<sup> -上標文字
