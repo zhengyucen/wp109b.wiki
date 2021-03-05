@@ -55,3 +55,5 @@ padding: 40px;內距 改變字與框框的距離
 margin: 40px;外距 改變2段標籤(字加框為一標籤)之間的距離
 
 範例:https://www.branbibi.com/blog/s.php?n=css-note&tid=CSS_%E7%9A%84_margin_%E8%88%87_padding_%E6%9C%89%E4%BB%80%E9%BA%BC%E5%B7%AE%E5%88%A5
+
+特殊符號範例:https://www.ucamc.com/e-learning/computer-skills/177-html-special-symbols.html
