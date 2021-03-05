@@ -32,6 +32,15 @@ ins -插入文字
 sub -下標文字
 sup -上標文字
 
+<!-- Remember to add more information here -->  註解幫助理解網頁
+
 https://www.w3schools.com/html/html_quotation_elements.asp 引用(較少使用)
 
 https://www.1keydata.com/css-tutorial/tw/border.php 邊框改變
+
+寫在head內可以一次改變所有p or h顏色
+<style>
+body {background-color: powderblue;}
+h1   {color: blue;}
+p    {color: red;} 
+</style>
