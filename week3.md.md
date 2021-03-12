@@ -62,3 +62,9 @@ fixed:元素的位置相對於瀏覽器窗口是固定位置。即使窗口是�
 relative:相對定位元素的定位是相對其正常位置。
 absoulte:絕對定位的元素的位置相對於最近的已定位父元素，如果元素沒有已定位的父元素，那麼它的位置相對於<html>
 sticky:它的行為就像position:relative;而當頁面滾動超出目標區域時，它的表現就像position:fixed;
+
+後代選擇器(以空格  分隔)
+子元素選擇器(以大於>號分隔）
+相鄰兄弟選擇器（以加號+分隔）
+普通兄弟選擇器（以波浪號～分隔）
+https://www.runoob.com/css/css-combinators.html
