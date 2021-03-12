@@ -13,3 +13,7 @@ p.center {text-align:center;}>>只有p受影響
 *則代表全部節點套用
 * {text-align: center;
    color: blue;}
+
+可以用,來一次改變多個節點
+h1, h2, p {text-align: center;
+           color: red;}
