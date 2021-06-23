@@ -8,7 +8,7 @@ hash網頁後面加#
 監聽事件:document.getElementById("myBtn").addEventListener("click", displayDate);
 當作出點擊 id= myBtn的動作時 進行displaydata的方法
 
-事件:直接加在html中,例如:<h1 onclick="changetext(this) "
+事件:直接加在html中,例如:h1 onclick="changetext(this) "
 可用:
 onclick:點擊
 onload:進入網頁
