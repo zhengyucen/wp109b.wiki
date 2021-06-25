@@ -1,27 +1,29 @@
 #第二周筆記
 
 實作都在week2檔案中
-
+## 字型變色
 style="color:red;" or style="color:#0000ff;" 後面色碼
-使字型變色
 
-title="I'm a tooltip"使鼠標移上去匯出現文字
+## 使鼠標移上去匯出現文字
+title="I'm a tooltip"
 
 屬性值應該始終被包括在引號內。
 雙引號是最常用的，不過使用單引號也沒有問題。
 Remark提示:在某些個別的情況下，比如屬性值本身就含有雙引號，那麼您必須使用單引號
-
-style="font-size:60px;"可以使字型放大
+## 可以使字型放大
+style="font-size:60px;"
 
 段落之間加上 hr 可以產生水平線
 br 放在字之間,則可以強制換行
 pre 取代 p 則是使用以你打的格式為主
+## 可以加在body(整夜變色)或只是加在p or h使該段背景變色
+style="background-color:powderblue;"
+## 可以變字體
+style="font-family:verdana;"
+## 對齊方式
+style="text-align:center;"
 
-style="background-color:powderblue;"可以加在body(整夜變色)或只是加在p or h使該段背景變色
-style="font-family:verdana;"可以變字體
-style="text-align:center;"對齊方式
-
-加在p後方
+## 加在p後方
 b - 粗體文字  
 strong -重要文字 
 i-斜體文字 
@@ -39,15 +41,18 @@ https://www.w3schools.com/html/html_quotation_elements.asp 引用(較少使用)
 
 https://www.1keydata.com/css-tutorial/tw/border.php 邊框改變
 
-內部改變(適用單個文件)寫在head內可以一次改變所有p or h顏色
+## 內部改變(適用單個文件)寫在head內可以一次改變所有p or h顏色
+```{r}
 <style>
 body {background-color: powderblue;}
 h1   {color: blue;}
 p    {color: red;} 
 </style>
-外部改變(適用多個文件)
+```
+## 外部改變(適用多個文件)
+```{r}
 <link rel="stylesheet" href="styles.css">寫在head內,由文件一次控制多個網站
-
+```
 https://www.w3schools.com/html/html_css.asp 範例
 
 border:12px solid powderblue;(邊框粗細和顏色)
@@ -60,7 +65,7 @@ margin: 40px;外距 改變2段標籤(字加框為一標籤)之間的距離
 
 絕對網址與相對網址:https://www.cadch.com/modules/news/article.php?storyid=241
 
-圖片:
+## 圖片:
 src-指定圖像的路徑
 alt-指定圖片的替代文字
 
