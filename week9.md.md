@@ -9,5 +9,13 @@ for(i in a)
 ```
 ## 輸出字串:
 console.log
-
+```{r}
 console.log("文字");
+```
+## 宣告:
+統一使用var宣告(不管int char)
+```{r}
+var i=0;
+```
+
+##
