@@ -1,40 +1,66 @@
-window.innerHeight - 瀏覽器窗口的內部高度(包括滾動條)
-window.innerWidth - 瀏覽器窗口的內部寬度(包括滾動條)
+##瀏覽器窗口的內部高度(包括滾動條)
+```{r}
+window.innerHeight 
 
-promt("") 可以彈跳出輸入框輸入
-
+##瀏覽器窗口的內部寬度(包括滾動條)
+```
+```{r}
+window.innerWidth
+```
+## 可以彈跳出輸入框輸入
+```{r}
+promt("") 
+```
 alert換行一樣用\n
+## 3秒後執行myFunction
+setTimeout(myFunction, 3000); 
+## 1秒後執行
+setInterval(myTimer, 1000); 
 
-setTimeout(myFunction, 3000); 3秒後執行myFunction
-setInterval(myTimer, 1000); 1秒後執行
-
-clearTimeout(myFunction)取消鬧鐘
+## 取消鬧鐘
+clearTimeout(myFunction)
 clearInterval(myTimer)
+## 通常搭配伺服端
+cookie:https://www.w3schools.com/js/js_cookies.asp \
+## 物件變字串
+JSON.stringify()
+## 用來找class=intro的元素
+var x=document.getElementsByClassName("intro");
+## 找段落
+getElementsByTagName 
+## 找id
+getElementById
 
-cookie:https://www.w3schools.com/js/js_cookies.asp 通常搭配伺服端
-
-JSON.stringify()物件變字串
-
-var x=document.getElementsByClassName("intro");用來找class=intro的元素
-getElementsByTagName 找段落
-getElementById 找id
-
-querySelector 取得第一個p id為intro
+## 取得第一個p id為intro 
+querySelector 
 document.querySelectorAll("p.intro");
 
-document.getElementById("demo").innerHTML = "Hello World!";給id=demo的元素文字
+## 給id=demo的元素文字
+document.getElementById("demo").innerHTML = "Hello World!";
 
+##  更改原本的標題
+```{r}
 var element = document.getElementById("id01");
-element.innerHTML = "New Heading"; 更改原本的標題
-
-document.getElementById("p2").style.color = "blue"; 也可以改style
+element.innerHTML = "New Heading"; 
+```
+## 也可以改style
+```{r}
+document.getElementById("p2").style.color = "blue"; 
 =document.querySelectorALL("#p2").style.color = "blue";
+```
+## 可以點擊文字觸發物件
+```{r}
+<h1 onclick="changeText(this)">Click on this text!</h1> 
+```
+## 滑鼠進入滑鼠離開觸發程式 點擊和放開來觸發程式
+```{r}
+<div onmouseover="mOver(this)" onmouseout="mOut(this)" 
+onmousedown="mDown(this)" onmouseup="mUp(this)" 
+```
+##  onchange 輸入結束時觸發程式
+```{r}
+輸入你的名字: <input type="text" id="fname" onchange="myFunction()">
+```
 
-<h1 onclick="changeText(this)">Click on this text!</h1> 可以點擊文字觸發物件
-
-<div onmouseover="mOver(this)" onmouseout="mOut(this)" 滑鼠進入滑鼠離開觸發程式
-onmousedown="mDown(this)" onmouseup="mUp(this)" 點擊和放開來觸發程式
-
-輸入你的名字: <input type="text" id="fname" onchange="myFunction()"> onchange 輸入結束時觸發程式
-
-addEventListener() 方法:https://www.runoob.com/js/js-htmldom-eventlistener.html
+## 監聽事件
+詳細方法:https://www.runoob.com/js/js-htmldom-eventlistener.html
