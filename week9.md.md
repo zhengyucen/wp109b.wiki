@@ -18,7 +18,11 @@ console.log("文字");
 var i=0;
 ```
 
-##array
+## array
 ```{r}
+var mycars = new Array();
+mycars[0] = "Saab";
+mycars[1] = "Volvo";
+mycars[2] = "BMW";
 var a=[[1,2,6]]
 ```
