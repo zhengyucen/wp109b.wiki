@@ -9,4 +9,5 @@ for(i in a)
 ```
 ## 輸出字串:
 console.log
+
 console.log("文字");
