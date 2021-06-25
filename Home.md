@@ -10,6 +10,8 @@
 
 *[第五周](week5.md) CSS
 
+*[第七周](week7.md) JS
+
 *[第十周](week10.md) JS
 
 *[第十一周](week11.md) JS
