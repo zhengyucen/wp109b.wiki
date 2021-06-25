@@ -1,33 +1,40 @@
-id 選擇器可以為標有特定 id 的 HTML 元素指定特定的樣式。id只能有一個,也可以指定特定的HTML元素使用id。
+## id 選擇器可以為標有特定 id 的 HTML 元素指定特定的樣式。id只能有一個,也可以指定特定的HTML元素使用id。
+```{r}
 #pjj1
 {text-align:center;
  color:red;}
 p#wolf
 {text-align:center;
  color:red;}
+```
 
-class 選擇器用於描述一組元素的樣式，class 選擇器有別於id選擇器，class可以在多個元素中使用。也可以指定特定的HTML元素使用class。
+## class 選擇器用於描述一組元素的樣式，class 選擇器有別於id選擇器，class可以在多個元素中使用。也可以指定特定的HTML元素使用class。
+```{r}
 .center {text-align:center;}
 p.center {text-align:center;}>>只有p受影響
-
-*則代表全部節點套用
+```
+## *則代表全部節點套用
+```{r}
 * {text-align: center;
    color: blue;}
-
-可以用,來一次改變多個節點
+```
+## 可以用,來一次改變多個節點
+```{r}
 h1, h2, p {text-align: center;
            color: red;}
-
-可以在最後面條透明度或是另外寫一條
+```
+## 可以在最後面條透明度或是另外寫一條
+```{r}
 div {background-color: green;
      opacity: 0.3;}
 background: rgba(0, 128, 0, 0.3)
-
-背景圖可以套用在個個節點
+```
+## 背景圖可以套用在個個節點
+```{r}
 body {background-image: url("bgdesert.jpg");}
 p {background-image: url("paper.gif");}
-
-圖繪填滿背景,不一定好看,所以可以用repeat
+```
+## 圖繪填滿背景,不一定好看,所以可以用repeat
 詳細例子:https://www.runoob.com/css/css-background.html
 圖像只在水平方向平鋪:background-repeat: repeat-x;
 圖像不重複:background-repeat: no-repeat;
@@ -35,7 +42,7 @@ p {background-image: url("paper.gif");}
 
 邊框設計:https://www.w3schools.com/css/css_border.asp
 
-字形設計:https://www.w3schools.com/css/css_text.asp
+## 字形設計:https://www.w3schools.com/css/css_text.asp
 text-transform: uppercase;全大寫
 text-transform: lowercase;全小寫
 text-transform: capitalize;第一個字母大寫
